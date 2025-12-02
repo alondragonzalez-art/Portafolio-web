@@ -1,0 +1,60 @@
+.seccion-contacto {
+    width: 100%;
+    background-color: var(--color-fondo-pagina); /* Fondo oscuro general */
+    padding: 80px 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.seccion-contacto h2 {
+    font-size: 3rem;
+    margin-bottom: 60px;
+    color: var(--color-logo-texto);
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.contenedor-info-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.redes-contacto {
+    display: flex;
+    gap: 50px;
+    font-size: 1.3rem;
+    color: var(--color-logo-texto);
+}
+
+.email-info {
+    font-size: 1.3rem;
+    color: var(--color-logo-texto);
+}
+
+.contacto-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.contacto-item .icono-placeholder {
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: var(--color-botones-cta); /* Color de los iconos */
+}
+
+.seccion-contacto .boton-trabaja-conmigo {
+    background-color: var(--color-botones-cta);
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 1.1rem;
+    border-radius: 30px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+}

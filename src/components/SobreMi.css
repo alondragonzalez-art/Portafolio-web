@@ -1,0 +1,58 @@
+.seccion-sobre-mi-contenedor {
+    width: 100%;
+    position: relative; 
+    display: flex;
+    justify-content: center;
+    padding-top: 100px; 
+}
+
+
+.logo-decorativo-sobremi {
+    position: absolute;
+    top: 15px; 
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+}
+
+.logo-decorativo-sobremi img {
+    height: 100px; 
+    margin: 0 15px;
+}
+
+.estrella-decorativa {
+    font-size: 2.5rem;
+    color: var(--color-logo-texto); 
+    line-height: 0;
+    margin: 0 5px;
+}
+
+
+.seccion-sobre-mi-contenido {
+    background-color: var(--color-fondo-secciones); 
+    width: 80%; 
+    max-width: 900px;
+    padding: 60px 80px;
+    margin-top: 50px; 
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.2);
+    text-align: left; 
+}
+
+.titulo-seccion {
+    font-size: 2.8rem;
+    margin-bottom: 30px;
+    text-align: center;
+    color: white; 
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.seccion-sobre-mi-contenido p {
+    margin-bottom: 1.5em;
+    line-height: 1.8;
+    font-size: 1.15rem;
+    color: #402c1c; 
+}

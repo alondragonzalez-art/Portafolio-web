@@ -1,0 +1,105 @@
+.header-principal {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 0;
+    background-color: var(--color-fondo-pagina);
+    position: relative;
+    /*top:0;
+    z-index: 100;*/
+}
+.contenedor-superior-header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+.boton-header {
+    margin-left: auto;
+    background-color: var(--color-botones-cta);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border: none;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
+
+.boton-header:hover {
+    background-color: #6f8eab; 
+}
+
+.iconos-sociales{
+    position: absolute;
+    top: 30px; 
+    left: 50px;
+    display: flex;
+    gap: 15px;
+
+}
+
+.icono-social {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px; 
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--color-botones-cta); 
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    font-weight: bold;
+}
+.contenedor-logo {
+    display: flex;
+    justify-content: center;
+    flex-grow: 1; 
+}
+.contenedor-logo img {
+    height: 120px; 
+    width: auto;
+    margin-bottom: 20px;
+
+}
+.navegacion-principal {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background-color: var(--color-barra-nav); 
+    border-radius: 0; 
+    box-shadow: none; 
+}
+.navegacion-principal button {
+    background: none;
+    border: none;
+    padding: 18px 40px; 
+    cursor: pointer;
+    font-size: 1.1rem;
+    color: var(--color-logo-texto); 
+    transition: background-color 0.3s, color 0.3s;
+    font-weight: bold; 
+    text-transform: uppercase;
+}
+
+.navegacion-principal button:hover,
+.navegacion-principal button.nav-activa { /*clase para el botón activo*/
+    background-color: var(--color-fondo-secciones); 
+    color: white;
+}
+.boton-cta {
+    background-color: var(--color-botones-cta); 
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 30px; 
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+}

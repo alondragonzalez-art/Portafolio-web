@@ -1,0 +1,86 @@
+
+.seccion-proyectos {
+  width: 100%;
+  background-color: var(--color-fondo-pagina);
+  padding-bottom: 80px;
+  min-height: 100vh;
+  color: var(--color-logo-texto);
+}
+
+
+.menu-categorias {
+  width: 100%;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 12px 18px;
+  background-color: var(--color-barra-nav);
+  overflow-x: auto; /*scroll horizontal en pantallas pequeñas */
+  white-space: nowrap;
+  -webkit-overflow-scrolling: touch;
+}
+
+
+.categoria-boton {
+  flex: 0 0 auto;
+  padding: 12px 18px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--color-logo-texto);
+  border-radius: 20px;
+  min-width: 90px;
+  max-width: 220px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+
+.categoria-boton:hover {
+  background-color: var(--color-fondo-secciones);
+  color: white;
+}
+
+.categoria-activa {
+  background-color: var(--color-fondo-secciones);
+  color: white;
+}
+
+
+.contenedor-trabajos {
+  padding: 30px 40px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.titulo-seccion-trabajos {
+  text-align: center;
+  color: var(--color-logo-texto);
+  font-size: 1.8rem;
+  margin-bottom: 24px;
+}
+
+
+.galeria-proyectos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 28px;
+}
+
+/*mensaje cuando no hay proyectos*/
+.mensaje-ningun-trabajo {
+  text-align: center;
+  padding: 40px 0;
+  color: #cfc3b8;
+  font-size: 1.05rem;
+}
+.galeria-proyectos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    padding: 0 40px;
+}

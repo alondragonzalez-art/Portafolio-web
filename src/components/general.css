@@ -1,0 +1,38 @@
+:root {
+    --color-fondo-pagina: #2d2d3a;
+    --color-logo-texto: #e1c6b7; 
+    --color-barra-nav: #90788d;
+    --color-fondo-seccion-sobremi: #f8c09e;
+    --color-botones-cta: #7b9ebc;
+    --color-tarjeta-blanca: #ffffff;
+    --color-tarjeta-descripcion: #2d2d3a; 
+    --color-separador: #a87e68; 
+    --color-fondo-secciones:#f8c09e;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    background-color: var(--color-fondo-pagina); 
+    font-family: 'Garamond', serif; 
+    color: var(--color-logo-texto); 
+    min-height: 100vh;
+    overflow-x: hidden;
+
+}
+
+.portafolio-app {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+button {
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+}

@@ -1,23 +1,30 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useState } from "react";
+import "./components/general.css";
+import Header from "./components/Header";
+import SobreMi from "./components/SobreMi";
+import Proyectos from "./components/Proyectos";
+import Contacto from "./components/Contacto";
 
 function App() {
+  const [vistaActual, setVistaActual] = useState("sobremi");
+
+  const renderizarContenido = () => {
+    switch (vistaActual) {
+      case "sobremi":
+        return <SobreMi />;
+      case "proyectos":
+        return <Proyectos />;
+      case "contacto":
+        return <Contacto />;
+      default:
+        return <SobreMi />;
+    }
+  };
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="portafolio-app">
+      <Header alNavegar={setVistaActual} />
+      <main className="contenido-principal">{renderizarContenido()}</main>
     </div>
   );
 }
